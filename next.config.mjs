@@ -1,16 +1,16 @@
-// next.config.mjs
 /** @type {import('next').NextConfig} */
 const isProd = process.env.NODE_ENV === "production";
-const repo = "huehive"; // ⚠️ must match your GitHub repo name
+const repo = "Huehive"; // match GitHub repo name exactly (case-sensitive)
 
 const nextConfig = {
-  output: "export",
+  eslint: { ignoreDuringBuilds: true },
+  typescript: { ignoreBuildErrors: true },
   images: { unoptimized: true },
+  output: "export",
   basePath: isProd ? `/${repo}` : "",
   assetPrefix: isProd ? `/${repo}/` : "",
   trailingSlash: true,
-  eslint: { ignoreDuringBuilds: true },
-  typescript: { ignoreBuildErrors: true },
 };
 
 export default nextConfig;
+
