@@ -148,7 +148,7 @@ Ayush Agarwal
 
 📌 How to Run Locally
 # Clone the repo
-git clone https://github.com/your-username/huehive.git  
+git clone https://github.com/Sxdarksoul/huehive.git  
 
 # Navigate
 cd huehive  
